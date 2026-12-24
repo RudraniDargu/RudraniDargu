@@ -2,7 +2,6 @@
 <h3 align="center">B.Tech Electronics & Computer Engineering (Honours in Data Science) | Aspiring Data Analyst, Cloud & Software Developer from Pune, India</h3>
 
 <p align="left">
-  🔭 Currently building <b>Clear Air Window</b> for AWS <i>Build with Winter Hacks</i><br>
   🌱 Currently learning <b>AWS Cloud Architecture, DevOps & PostgreSQL</b><br>
   🏆 <b>Foundation for Excellence (FFE) Scholar</b> • <b>CMI FLY-Scholar</b><br>
   💬 Ask me about <b>Python, SQL, Data Analytics, Databases & FastAPI</b>
@@ -36,7 +35,6 @@
 
 <h3 align="left">Featured Projects:</h3>
 <ul>
-  <li><b>Clear Air Window</b> — Solo hackathon build for AWS <i>Build with Winter Hacks</i> focused on air quality insights.</li>
   <li><b>agri ai</b> — Multilingual smart agriculture assistant with crop suggestions, Crop Doctor image disease analysis, and mandi prices (<i>FastAPI, PostgreSQL, OpenRouter API, Sanity</i>).</li>
   <li><b>AQI Detection System</b> — Air Quality Index monitoring and detection system.</li>
   <li><b>Forest Fire Detection</b> — Project & case study on early detection of forest fires.</li>
