@@ -32,10 +32,3 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
-
-<h3 align="left">Featured Projects:</h3>
-<ul>
-  <li><b>agri ai</b> — Multilingual smart agriculture assistant with crop suggestions, Crop Doctor image disease analysis, and mandi prices (<i>FastAPI, PostgreSQL, OpenRouter API, Sanity</i>).</li>
-  <li><b>AQI Detection System</b> — Air Quality Index monitoring and detection system.</li>
-  <li><b>Forest Fire Detection</b> — Project & case study on early detection of forest fires.</li>
-</ul>
