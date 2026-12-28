@@ -4,7 +4,7 @@
 <p align="left">
   🌱 Currently learning <b>AWS Cloud Architecture, DevOps & PostgreSQL</b><br>
   🏆 <b>Foundation for Excellence (FFE) Scholar</b> • <b>CMI FLY-Scholar</b><br>
-  💬 Ask me about <b>Python, SQL, Data Analytics, Databases & FastAPI</b>
+  💬 Ask me about <b>Python, SQL, Data Analytics & Databases</b>
 </p>
 
 <h3 align="left">Connect with me:</h3>
