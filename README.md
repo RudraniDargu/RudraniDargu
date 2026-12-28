@@ -1,15 +1,22 @@
 <h1 align="center">Hi 👋, I'm Rudrani Dargu</h1>
-<h3 align="center">B.Tech Electronics & Computer Engineering (Honours in Data Science) | Aspiring Data Analyst, Cloud & Software Developer from Pune, India</h3>
+<h3 align="center">B.Tech in Electronics & Computer Engineering (Honours in Data Science) | PES Modern College of Engineering, Pune</h3>
+<p align="center">
+  <b>Aspiring Data Analyst, Cloud & Software Developer</b>
+</p>
 
 <p align="left">
-  🌱 Currently learning <b>AWS Cloud Architecture, DevOps & PostgreSQL</b><br>
+  🎓 3rd-year undergraduate at <b>PES Modern College of Engineering</b> (Savitribai Phule Pune University)<br>
+  🌱 Currently building skills in <b>AWS Cloud Architecture, DevOps & PostgreSQL</b><br>
   🏆 <b>Foundation for Excellence (FFE) Scholar</b> • <b>CMI FLY-Scholar</b><br>
-  💬 Ask me about <b>Python, SQL, Data Analytics & Databases</b>
+  💬 Ask me about <b>Python, SQL, Data Analytics, REST APIs & Databases</b>
 </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank">
+  <a href="https://portfolio-rudrani-dargu.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/rudrani-dargu-79aa98324" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR-EMAIL@example.com">
@@ -21,6 +28,7 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
