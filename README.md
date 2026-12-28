@@ -24,6 +24,13 @@
   </a>
 </p>
 
+<h3 align="left">Featured Projects:</h3>
+<ul>
+  <li>
+    <b><a href="https://github.com/YOUR-USERNAME/YOUR-LIBRA-REPO" target="_blank">Libra — Library Management System</a></b>: A structured system for managing library inventory, book issuing/returns, and user records efficiently.
+  </li>
+</ul>
+
 <h3 align="left">Languages, Databases & Tools:</h3>
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
