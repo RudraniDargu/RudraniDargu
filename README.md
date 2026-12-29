@@ -11,6 +11,20 @@
   💬 Ask me about <b>Python, SQL, Data Analytics, REST APIs & Databases</b>
 </p>
 
+## 🚀 Featured Projects
+
+### 📊 [Weather Analytics](https://github.com/RudraniDargu/weather-analytics)
+End-to-end analysis of 12 months of weather data for six Indian cities, with SQL queries, charts and a REST API.
+
+**Tools:** Python, SQL, SQLite, pandas, Matplotlib, FastAPI
+
+**Finding:** Kolkata and Mumbai received similar rainfall, but Mumbai had far fewer rainy days.
+
+### 📚 [LibraHub: Library Management System](https://github.com/RudraniDargu/LibraHub-Library-Management-System)
+Web app to manage books and members, issue and return books, and view transaction history.
+
+**Tools:** Python, Flask, MongoDB, HTML
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://portfolio-rudrani-dargu.vercel.app/" target="_blank">
