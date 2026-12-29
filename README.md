@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rudrani Dargu</h1>
 <h3 align="center">B.Tech in Electronics & Computer Engineering (Honours in Data Science) | PES Modern College of Engineering, Pune</h3>
 <p align="center">
-  <b>Aspiring Data Analyst, Cloud & Software Developer</b>
+  <b>Aspiring Data Analyst | Cloud & Software Development | Python, SQL, AWS, Power BI</b>
 </p>
 
 <p align="left">
